@@ -1,0 +1,19 @@
+{
+  "name": "habitify",
+  "displayName": "Habitify",
+  "version": "0.1.0",
+  "description": "Check in on habits, review progress and get back on track with your Habitify account.",
+  "author": {
+    "name": "Habitify",
+    "url": "https://www.habitify.me"
+  },
+  "homepage": "https://www.habitify.me",
+  "repository": "https://github.com/Unstatic-co/habitify-ai",
+  "license": "Apache-2.0",
+  "keywords": ["habits", "habit tracker", "productivity", "wellness", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.habitify.me/habitify-mcp",
+  "supportUrl": "https://feedback.habitify.me",
+  "privacyPolicyUrl": "https://www.habitify.me/privacy-policy",
+  "termsOfServiceUrl": "https://www.habitify.me/terms-of-use"
+}

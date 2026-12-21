@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "habitify": {
+      "type": "http",
+      "url": "https://mcp.habitify.me/mcp"
+    }
+  }
+}

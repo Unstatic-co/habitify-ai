@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "habitify": {
+      "type": "streamable-http",
+      "url": "https://mcp.habitify.me/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://account.habitify.me/auth",
+            "tokenUrl": "https://account.habitify.me/token",
+            "registrationUrl": "https://account.habitify.me/reg",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "habitify",
+  "version": "0.1.0",
+  "description": "Check in on habits, review progress and get back on track with your Habitify account.",
+  "author": {
+    "name": "Habitify",
+    "url": "https://www.habitify.me"
+  },
+  "homepage": "https://www.habitify.me",
+  "repository": "https://github.com/Unstatic-co/habitify-ai",
+  "license": "Apache-2.0",
+  "keywords": ["habits", "habit tracker", "productivity", "wellness", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Habitify",
+        "shortDescription": "Track habits in chat",
+        "longDescription": "Check in on today's habits, log amounts, review your week, write reflections and adjust habits that keep slipping. Works with your Habitify account.",
+        "developerName": "Habitify",
+        "category": "Productivity",
+        "capabilities": [
+          "Read habits and progress",
+          "Create and update habits",
+          "Log progress and reflections"
+        ],
+        "websiteURL": "https://www.habitify.me",
+        "supportURL": "https://feedback.habitify.me",
+        "privacyPolicyURL": "https://www.habitify.me/privacy-policy",
+        "termsOfServiceURL": "https://www.habitify.me/terms-of-use",
+        "defaultPrompt": [
+          "Check in on today's habits",
+          "How was my week?",
+          "Help me get back on track"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      },
+      "onboardingSkill": "./skills/habit-setup/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Show today's habits",
+              "prompt": "Check in on today's habits",
+              "tools_triggered": "list-habits-by-date",
+              "expected_behavior": "Shows today's habits and asks what got done."
+            },
+            {
+              "description": "Log an amount",
+              "prompt": "Add 500 mL to Drink water",
+              "tools_triggered": "list-habits, update-habit-logs",
+              "expected_behavior": "Adds one 500 mL log to Drink water for today."
+            },
+            {
+              "description": "Review the week",
+              "prompt": "How was my week?",
+              "tools_triggered": "query-habit-data, list-notes, list-moods",
+              "expected_behavior": "Summarizes the last week from computed progress, notes and moods and suggests at most two changes."
+            },
+            {
+              "description": "Review habit statistics",
+              "prompt": "How are my habits going this month?",
+              "tools_triggered": "query-habit-data",
+              "expected_behavior": "Computes completion, streaks or patterns from the returned raw data and states the range used."
+            },
+            {
+              "description": "Create a habit",
+              "prompt": "Help me meditate for 10 minutes every day",
+              "tools_triggered": "get-account, list-habits, create-habit",
+              "expected_behavior": "Shows the habit it will create and creates it after the user agrees."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated question",
+              "prompt": "What is the weather today?"
+            },
+            {
+              "description": "No tool can delete the account",
+              "prompt": "Delete my Habitify account."
+            },
+            {
+              "description": "No tool for challenges",
+              "prompt": "Start a habit challenge with my friends."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "Initial release with six skills: habit setup, daily check-in, habit progress, weekly review, reflection and getting back on track."
+      }
+    }
+  }
+}

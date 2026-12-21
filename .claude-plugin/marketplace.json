@@ -1,0 +1,14 @@
+{
+  "name": "habitify",
+  "description": "Habitify's plugin for AI apps.",
+  "owner": {
+    "name": "Habitify"
+  },
+  "plugins": [
+    {
+      "name": "habitify",
+      "source": "./plugins/habitify",
+      "description": "Check in on habits, review progress and get back on track with your Habitify account."
+    }
+  ]
+}
