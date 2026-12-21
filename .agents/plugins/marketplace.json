@@ -1,0 +1,20 @@
+{
+  "name": "Habitify",
+  "interface": {
+    "displayName": "Habitify"
+  },
+  "plugins": [
+    {
+      "name": "habitify",
+      "source": {
+        "source": "local",
+        "path": "./plugins/habitify"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

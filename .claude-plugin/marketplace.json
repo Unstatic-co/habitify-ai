@@ -1,14 +1,19 @@
 {
   "name": "habitify",
-  "description": "Habitify's plugin for AI apps.",
+  "description": "Build your routine, track your habits and see your progress.",
   "owner": {
-    "name": "Habitify"
+    "name": "Unstatic-co"
   },
   "plugins": [
     {
       "name": "habitify",
       "source": "./plugins/habitify",
-      "description": "Check in on habits, review progress and get back on track with your Habitify account."
+      "description": "Check in on habits, review progress and get back on track with your Habitify account.",
+      "keywords": [
+        "habit-tracking",
+        "productivity",
+        "self-improvement"
+      ]
     }
   ]
 }

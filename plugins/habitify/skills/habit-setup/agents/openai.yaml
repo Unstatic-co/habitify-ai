@@ -1,7 +1,0 @@
-dependencies:
-  tools:
-    - type: "mcp"
-      value: "habitify"
-      description: "Habitify habits, logs, notes and progress"
-      transport: "streamable_http"
-      url: "https://mcp.habitify.me/mcp"
